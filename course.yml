@@ -21,6 +21,10 @@ labs_per_chapter: 3                   # 每章实验数；0 表示没有实验
 lab_section: 本章实验                 # 实验部分的二级标题；导论用“在线体验”
 lab_word: 实验                        # 每个实验的三级标题前缀（### 实验 N-M）；导论用“体验”
 frontier_title: 前沿视窗              # 每章“前沿”小节的名称，导论用“身边的 AI”
+slides:                               # 课件的课程特色（系列统一版式见 tools/make_slides.py）
+  family: 数据                        # 课程群：基础 / 系统 / 数据 / 模型 / 应用，决定主题色
+  case: 食客说美食点评平台 · 运营小林管数据   # 封面“贯穿案例”
+  character: xiaolin                  # 故事页默认人物插画 slides/images/xiaolin.png
 certificates:                         # 对应的职业证书
   - name: 人工智能训练师（四级）
     issuer: 人力资源和社会保障部、工业和信息化部，《人工智能训练师国家职业技能标准》（2021 年版）
