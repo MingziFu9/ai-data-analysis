@@ -406,7 +406,7 @@ parts = [clean_orders(first, shops), clean_orders(second, shops)]
 
 这样做的好处是：同样的规则只写一次，不会因为复制粘贴而改漏；规则要改时只改一处；别人拿到 `cleaning.py` 就能复现你的清洗过程。这种把多个处理步骤串起来、可以反复使用的处理过程，常被称为[**数据处理流水线**](../../appendix/glossary.md#g-数据处理流水线 "把多个数据处理步骤按顺序串起来、可以对新数据反复执行的处理过程"){ .term }。实验 4-3 会验证：分两批清洗和一次清洗，得到的结果完全一样。
 
-??? microvideo "思维工具微课｜“重复的就删掉”，这条规则会误伤谁？　4 分 05 秒"
+??? microvideo "思维工具微课｜“重复的就删掉”，这条规则会误伤谁？　2 分 14 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/a2.jpg">
       <source src="../../assets/video/a2.mp4" type="video/mp4">

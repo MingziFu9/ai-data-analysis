@@ -336,13 +336,13 @@ B − A = +1.28%，95% 置信区间 [+0.53%, +2.04%]，p < 0.001
 动画：A/B 测试判读。调整每组访客数和两组的转化率，看差值的置信区间和 p 值，以及能不能下结论。[全屏打开](../../sims/ab-test/main.html){ target=_blank }
 { .sim-caption }
 
-??? microvideo "思维工具微课｜促销之后销量涨了两成，是促销的功劳吗？　4 分 30 秒"
+??? microvideo "思维工具微课｜促销之后销量涨了两成，是促销的功劳吗？　2 分 08 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/a4.jpg">
       <source src="../../assets/video/a4.mp4" type="video/mp4">
     </video>
 
-    **这一集的思维工具：基线对照。** 什么时候用：“做了某事之后，变好了”。怎么用：没做的那一组，变了多少？。局限：有些事留不出对照组。
+    **这一集的思维工具：基线对照。** 什么时候用：“做了某事之后，变好了”。怎么用：没做的那一组，变了多少？局限：有些事留不出对照组。
 
     **看完选两件做：**
 

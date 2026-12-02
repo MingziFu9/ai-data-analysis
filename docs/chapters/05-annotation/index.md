@@ -240,7 +240,7 @@ description: 为什么人工智能需要标注数据，常见的文本、图像�
 !!! tip "试标时一致率多少算够？"
     不同任务的要求不同。情感分类这类主观性较强的任务，修订后的规范通常要让两人一致率达到 85%～90% 以上；实体标注、目标框标注这类客观性较强的任务，要求更高。第 6 章会学习比一致率更严格的衡量方法 Kappa 系数。
 
-??? microvideo "思维工具微课｜同一句话，两个人标得不一样　4 分 01 秒"
+??? microvideo "思维工具微课｜同一句话，两个人标得不一样　2 分 10 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/a3.jpg">
       <source src="../../assets/video/a3.mp4" type="video/mp4">

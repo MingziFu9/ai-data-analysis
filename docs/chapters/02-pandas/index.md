@@ -440,7 +440,7 @@ print(a.shape, a.dtype)         # 形状 (3,)，类型 int64
 
 **pandas 3.0 的变化。** pandas 是数据分析领域使用最广的库，由 Wes McKinney 在 2008 年开始开发。<sup class="cite">[[1]](#ref2-1)</sup> 2026 年发布的 pandas 3.0 有两个初学者能感受到的变化：一是文字列默认显示为 `str` 类型，以前是 `object`；二是全面采用“写时复制”（Copy-on-Write），从一张表里取出一部分再修改，不会再悄悄改动原表，也不会再弹出让很多人困惑的 `SettingWithCopyWarning` 警告。<sup class="cite">[[2]](#ref2-2)</sup> 网上很多旧教程是按 pandas 1.x、2.x 写的，遇到个别写法不一样时，以官方文档为准。
 
-**更快的新工具。** 数据量到了几千万行，pandas 会变慢、占内存。近几年出现了 Polars、DuckDB 等新工具，它们能利用多核 CPU 并行计算，速度快很多，写法也和 pandas 相近。<sup class="cite">[[3]](#ref2-3)</sup><sup class="cite">[[4]](#ref2-4)</sup> 对本课程来说 pandas 完全够用，知道有这些工具，以后遇到大数据时知道往哪里找就行。真正的海量数据要用 Spark 等分布式工具，见“大数据技术处理技术”课程。
+**更快的新工具。** 数据量到了几千万行，pandas 会变慢、占内存。近几年出现了 Polars、DuckDB 等新工具，它们能利用多核 CPU 并行计算，速度快很多，写法也和 pandas 相近。<sup class="cite">[[3]](#ref2-3)</sup><sup class="cite">[[4]](#ref2-4)</sup> 对本课程来说 pandas 完全够用，知道有这些工具，以后遇到大数据时知道往哪里找就行。真正的海量数据要用 Spark 等分布式工具，见“大数据处理技术”课程。
 
 ## 本章实验
 

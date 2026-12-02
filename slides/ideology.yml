@@ -4,7 +4,7 @@
 - id: A1
   title: 网上下载的一份数据，能直接拿来用吗？
   tool: 三问来源
-  duration: '4:07'
+  duration: '2:14'
   summary: 网上下载的数据算出的均价偏低，原来说明里写着一句小字：先问数据来源。
   chapter: 3
   section: '3.1'
@@ -14,7 +14,7 @@
 - id: A2
   title: “重复的就删掉”，这条规则会误伤谁？
   tool: 找反例
-  duration: '4:05'
+  duration: '2:14'
   summary: “名字一样就删”的清洗规则误删了同名顾客，用反例检验规则。
   chapter: 4
   section: '4.7'
@@ -24,7 +24,7 @@
 - id: A3
   title: 同一句话，两个人标得不一样
   tool: 验收标准先行
-  duration: '4:01'
+  duration: '2:10'
   summary: 两个人标同一批数据，四分之一不一致：先写清标注规范。
   chapter: 5
   section: '5.4'
@@ -34,7 +34,7 @@
 - id: A4
   title: 促销之后销量涨了两成，是促销的功劳吗？
   tool: 基线对照
-  duration: '4:30'
+  duration: '2:08'
   summary: 促销后销量涨了两成，可没促销的店也涨了，先找对照组再下结论。
   chapter: 7
   section: '7.6'
@@ -44,7 +44,7 @@
 - id: A5
   title: 这张图涨得吓人，先看哪里？
   tool: 三问来源
-  duration: '4:11'
+  duration: '2:04'
   summary: 一张柱子高出三倍的图，纵轴却不是从零开始：看图先看来源和坐标。
   chapter: 8
   section: '8.4'
@@ -54,7 +54,7 @@
 - id: A6
   title: 推荐得越准，用户就越高兴吗？
   tool: 授权与知情
-  duration: '4:05'
+  duration: '2:17'
   summary: 用了位置和通讯录让推荐更准，用户却觉得被跟踪：用数据要授权和知情。
   chapter: 10
   section: '10.6'
